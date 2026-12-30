@@ -196,6 +196,8 @@ While the mission of combating child sexual abuse is extremely important, it is 
   * **```[48][0-9AB][1-9A-HJ-NP-Za-km-z]{93}```**
 * Dash address (DASH)
   * **```X[1-9A-HJ-NP-Za-km-z]{33}```**
+* Nano address (XNO)
+  * **```(nano|xrb)_[13][13-9a-km-uw-z]{59}```**
 
 ### Cryptocurrency Address Examples
 
@@ -217,6 +219,8 @@ While the mission of combating child sexual abuse is extremely important, it is 
   * **```DJJ2gcQ6WP59Z7mRuGKaW6sbMpcBvGqfoE```**
 * Dash
   * **```XcsNx9hSEqDzFZrBrVViiZ8GhYgndBVyEY```**
+* Nano
+  * **```nano_14juy8t73hk1tewnwtubmi3jtkdnk4f9p5d1xhk9i9fjfxpu8q9orkykxyww```**
 
 ## Android Resources
 
