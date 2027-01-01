@@ -65,6 +65,7 @@ Resources provided by the community that can serve to be useful for Law Enforcem
 ### Phishing
 
 * [PhishTank](http://phishtank.org/) - PhishTank is a collaborative clearing house for data and information about phishing on the Internet.
+* [Scanify](https://scanify.to/url-scanner) - Checks a suspicious link for phishing and malware and shows its redirects, domain age and a screenshot of the page.
 
 ## Computer Investigations
 
